@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arezoo Rahimi, M.Sc. | Earth Observation &amp; Landscape Modelling</title>
+  <meta name="description" content="Academic research portfolio of Arezoo Rahimi, M.Sc. (University of Tabriz): Open-data optical Earth Observation, Google Earth Engine, spatial machine learning, OBIA, and landscape fragmentation modelling.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top">Arezoo Rahimi, M.Sc.</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#apps">Interactive EO Apps</a>
+        <a href="#figures">Benchmark Figures</a>
+        <a href="#publications">Publications</a>
+        <a href="#background">Methods &amp; Education</a>
+        <a href="assets/RAHIMI_Arezoo_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- Section 1: Hero & Instant Links -->
+    <section class="hero" aria-labelledby="hero-name">
+      <h1 id="hero-name">Arezoo Rahimi, M.Sc.</h1>
+      <p class="hero-subtitle">Earth Observation, Spatial Machine Learning &amp; Landscape Modelling Researcher</p>
+      <p class="hero-meta">
+        Tabriz, Iran &nbsp;|&nbsp;
+        <a href="mailto:arezoo.rahimi.9121@gmail.com">arezoo.rahimi.9121@gmail.com</a>
+      </p>
+      <p class="hero-summary">
+        M.Sc. in Land Use Planning (University of Tabriz; GPA 18.62/20.00; Thesis 19.60/20.00; Ranked 27th / Top 0.01% nationwide) studying how water transfers, hydro-climatic extremes, and peri-urban growth reshape agricultural landscapes across semi-arid and temperate climates.
+      </p>
+      <div class="button-row">
+        <a class="btn btn-primary" href="assets/RAHIMI_Arezoo_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+        <a class="btn" href="https://orcid.org/0000-0002-4442-9453" target="_blank" rel="noopener">ORCID</a>
+        <a class="btn" href="https://github.com/ArezooRahimi" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/arezoorahimi/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Interactive Earth Observation Apps -->
+    <section id="apps" aria-labelledby="heading-apps">
+      <h2 id="heading-apps" class="section-heading">Featured Interactive Earth Observation Apps</h2>
+      <div class="grid-two">
+
+        <!-- Card 1: Leipzig & Miandoab -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              src="assets/img/leipzig_miandoab_app.png"
+              alt="Interactive Google Earth Engine split-screen comparison of 10 m Sentinel-2 classifications across Leipzig and Miandoab"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            >
+            <div class="img-placeholder">
+              <span class="placeholder-title">Interactive GEE Split-Screen Explorer Preview</span>
+              <span class="placeholder-path">assets/img/leipzig_miandoab_app.png</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Leipzig &amp; Miandoab Multi-Algorithm ML &amp; Fragmentation Explorer (2018-2026)</h3>
+            <p class="card-text">
+              ~45.16M 10 m Sentinel-2 pixels across 16 UTM GeoTIFFs comparing temperate Leipzig, Germany (104,715.96 ha) and semi-arid Miandoab, Iran (121,081.86 ha). Benchmarked RF, GTB, RBF-SVM, and CART using 5-fold Spatial Block CV (3 km &times; 3 km). Showed a +14.31 pp cross-climate OA gap (Wilcoxon p = 0.0078) and 3- to 5-fold FRAGSTATS fragmentation divergence across classifiers (p &lt; 0.0001, Kendall's W = 0.900-0.925) despite invariant class composition (PLAND p = 0.522).
+            </p>
+            <div class="card-links">
+              <a class="btn btn-sm btn-eo" href="https://gen-lang-client-0825000610.projects.earthengine.app/view/periurban-ml-fragmentation-explorer" target="_blank" rel="noopener">Live GEE App</a>
+              <a class="btn btn-sm" href="https://doi.org/10.5281/zenodo.25651300" target="_blank" rel="noopener">Zenodo (CC BY 4.0)</a>
+              <a class="btn btn-sm" href="https://github.com/ArezooRahimi/gee-fragstats-periurban-benchmark" target="_blank" rel="noopener">GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Southern Lake Urmia -->
+        <article class="card">
+          <div class="card-media">
+            <img
+              src="assets/img/lake_urmia_app.png"
+              alt="Interactive Google Earth Engine 42-year CA-Markov hindcast audit across the Southern Lake Urmia and Miandoab basin"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            >
+            <div class="img-placeholder">
+              <span class="placeholder-title">Interactive GEE Lake Urmia Audit Preview</span>
+              <span class="placeholder-path">assets/img/lake_urmia_app.png</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Southern Lake Urmia 42-Year CA-Markov Hindcast Audit (1984-2026)</h3>
+            <p class="card-text">
+              Reproducible GEE Sentinel-2 + 30 m SRTM DEM pipeline achieving 90.29% OA (Kappa = 0.8867) across 2,886.73 sq km (350 independent validation points), auditing a published 2032 TerrSet CA-Markov forecast against 2018-2026 satellite observations under non-stationary hydro-climatic regimes.
+            </p>
+            <div class="card-links">
+              <a class="btn btn-sm btn-eo" href="https://gen-lang-client-0825000610.projects.earthengine.app/view/lake-urmia-lulc-audit" target="_blank" rel="noopener">Live GEE App</a>
+              <a class="btn btn-sm" href="https://doi.org/10.5281/zenodo.24248109" target="_blank" rel="noopener">Zenodo (CC BY 4.0)</a>
+              <a class="btn btn-sm" href="https://github.com/ArezooRahimi/lake-urmia-gee-ca-markov-audit" target="_blank" rel="noopener">GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Selected 300 DPI Benchmark Figures -->
+    <section id="figures" aria-labelledby="heading-figures">
+      <h2 id="heading-figures" class="section-heading">Selected Open-Science Benchmark Figures (300 DPI)</h2>
+      <div class="grid-two">
+        <figure class="card figure-card" style="margin:0;">
+          <a class="card-media" href="assets/img/fig_periurban_disagreement.png" target="_blank" rel="noopener">
+            <img src="assets/img/fig_periurban_disagreement.png" alt="Full-resolution 10 m peri-urban boundary comparison across RF, GTB, SVM, CART, and model disagreement in Miandoab and Leipzig">
+          </a>
+          <figcaption class="figure-caption">
+            <strong>10 m Peri-Urban Boundary Disagreement (2026):</strong> Full-resolution 4 km &times; 4 km transition windows comparing RF, GTB, RBF-SVM, and CART classifications alongside pixel-wise model disagreement (47.5% in semi-arid Miandoab vs. 31.4% in temperate Leipzig).
+          </figcaption>
+        </figure>
+
+        <figure class="card figure-card" style="margin:0;">
+          <a class="card-media" href="assets/img/fig_fragmentation_propagation.png" target="_blank" rel="noopener">
+            <img src="assets/img/fig_fragmentation_propagation.png" alt="Propagation of machine learning classifier selection into cropland PLAND, PD, ED, and AREA_MN metrics across Miandoab and Leipzig">
+          </a>
+          <figcaption class="figure-caption">
+            <strong>Classifier-to-Fragmentation Propagation:</strong> Across 16 UTM Sentinel-2 rasters, cropland composition (PLAND) remains stable across learners (Friedman p = 0.522), whereas patch density (PD), edge density (ED), and mean patch area (AREA_MN) diverge 3- to 5-fold (p &lt; 0.0001).
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 3: Publications, Open-Science Benchmarks & Thesis (6 Verified Entries) -->
+    <section id="publications" aria-labelledby="heading-pubs">
+      <h2 id="heading-pubs" class="section-heading">Publications, Open-Science Benchmarks &amp; Thesis</h2>
+      <ol class="pub-list">
+
+        <!-- Entry 1 -->
+        <li class="pub-item">
+          <div class="pub-header">
+            <!-- STATUS TOGGLE (1-LINE EDIT): Once submitted to Elsevier, change class to "badge badge-eval" and text to "Submitted - Ecological Informatics, Elsevier" -->
+            <span class="badge badge-prep">Finalized for Submission - Ecological Informatics, Elsevier</span>
+          </div>
+          <p class="pub-citation">
+            <strong>Rahimi, A.</strong> (Corresponding), &amp; Morakabsazi, A. (2026). &ldquo;Benchmarking Multi-Algorithm Machine Learning Classifiers in Google Earth Engine and Landscape Fragmentation Metrics Across Semi-Arid and Temperate Peri-Urban Agricultural Belts.&rdquo;
+          </p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.5281/zenodo.25651300" target="_blank" rel="noopener">Zenodo DOI: 10.5281/zenodo.25651300</a>
+            <a href="https://github.com/ArezooRahimi/gee-fragstats-periurban-benchmark" target="_blank" rel="noopener">GitHub Repository</a>
+            <a href="https://gen-lang-client-0825000610.projects.earthengine.app/view/periurban-ml-fragmentation-explorer" target="_blank" rel="noopener">Live GEE App</a>
+            <!-- SSRN PREPRINT PLACEHOLDER: Uncomment and paste URL below once SSRN First Look Preprint link is issued -->
+            <!-- <a href="https://ssrn.com/abstract=XXXXXXX" target="_blank" rel="noopener">SSRN First Look Preprint</a> -->
+          </div>
+        </li>
+
+        <!-- Entry 2 -->
+        <li class="pub-item">
+          <div class="pub-header">
+            <span class="badge badge-eval">Under Evaluation - Applied Geomatics, Springer Nature</span>
+          </div>
+          <p class="pub-citation">
+            <strong>Rahimi, A.</strong> (2026). &ldquo;Auditing Cellular Automata-Markov (CA-Markov) Land-Cover Projections Under Non-Stationary Hydro-Climatic Regimes: A 42-Year Multi-Sensor Earth Observation Benchmark and Mid-Term Hindcast (1984-2026) in the Southern Lake Urmia Basin.&rdquo; Submitted Nov 26, 2026 (Research Square In Review). Sole author.
+          </p>
+          <div class="pub-links">
+            <a href="https://doi.org/10.5281/zenodo.24248109" target="_blank" rel="noopener">Zenodo DOI: 10.5281/zenodo.24248109</a>
+            <a href="https://github.com/ArezooRahimi/lake-urmia-gee-ca-markov-audit" target="_blank" rel="noopener">GitHub Repository</a>
+            <a href="https://gen-lang-client-0825000610.projects.earthengine.app/view/lake-urmia-lulc-audit" target="_blank" rel="noopener">Live GEE App</a>
+          </div>
+        </li>
+
+        <!-- Entry 3 -->
+        <li class="pub-item">
+          <div class="pub-header">
+            <span class="badge badge-pub">Peer-Reviewed Conference Paper - English</span>
+          </div>
+          <p class="pub-citation">
+            Ghanbari, A., Valizadeh Kamran, K., &amp; <strong>Rahimi, A.</strong> (2022). &ldquo;Applying Object-Oriented Processing Techniques for Investigating Land Use/Land Cover Changes and Predicting Future Changes (Case Study: Miandoab, Iran).&rdquo; <em>Proceedings Book of the 4th Intercontinental Geoinformation Days (IGD)</em>, Mersin, Turkey, 4(2), 258-261. ISBN 978-605-73805-7-9.
+          </p>
+          <p class="pub-note">
+            eCognition 9.1 OBIA + TerrSet CA-Markov simulation to 2032 across 1,277.00 sq km (89.0% OA, Kappa = 0.8770).
+          </p>
+        </li>
+
+        <!-- Entry 4 -->
+        <li class="pub-item">
+          <div class="pub-header">
+            <span class="badge badge-pub">Peer-Reviewed Journal Article - Persian with English Abstract</span>
+          </div>
+          <p class="pub-citation">
+            Ghanbari, A., <strong>Rahimi, A.</strong>, &amp; Al-Sadat Mousavi, T. (2020). &ldquo;An Investigation of Land Use Change Based on the Analysis of Metrics Images Land by Using of Remote Sensing and GIS in the City of Miandoab.&rdquo; <em>Journal of Geographic Space</em>, 20(69), 117-130.
+          </p>
+          <p class="pub-note">
+            ENVI 5.1 Artificial Neural Network classification of 10 m SPOT-5 (2005) and Sentinel-2 (2017) imagery paired with FRAGSTATS 4.2 landscape metrics (patch count rose from 2,650 to 7,394).
+          </p>
+        </li>
+
+        <!-- Entry 5 -->
+        <li class="pub-item">
+          <div class="pub-header">
+            <span class="badge badge-pub">M.Sc. Thesis - Grade 19.60 / 20.00 (123 pp.)</span>
+          </div>
+          <p class="pub-citation">
+            <strong>Rahimi, A.</strong> (2018). <em>Investigation of the Effects of Zarrinehrud River Water Transfer on Land Use Changes in Miandoab Township Using Object-Based Satellite Image Analysis</em>. M.Sc. Thesis, Department of Geography and Rural Planning, University of Tabriz, Iran. Supervisors: Prof. Dr. Abolfazl Ghanbari &amp; Prof. Dr. Khalil Valizadeh Kamran.
+          </p>
+          <p class="pub-note">
+            Multi-decadal (1984-2018) Landsat 5/7/8, Sentinel-2A, and 30 m DEM Object-Based Image Analysis in eCognition Developer 9.1 across 1,277.00 sq km (93.0% OA, Kappa = 0.9100 on 22,511 reference pixels).
+          </p>
+        </li>
+
+        <!-- Entry 6 -->
+        <li class="pub-item">
+          <div class="pub-header">
+            <span class="badge badge-pub">International Conference Paper</span>
+          </div>
+          <p class="pub-citation">
+            Ghanbari, A., <strong>Rahimi, A.</strong> (Corresponding), &amp; Al-Sadat Mousavi, T. (2017). &ldquo;Evaluation of Ecological Capability for Forestry Development in GIS Environment (Case Study: Tabriz County).&rdquo; <em>Proceedings of the 2nd International Conference on Earth, Space, and Clean Energy</em>, Tabriz, Iran.
+          </p>
+          <p class="pub-note">
+            GIS-based multi-criteria spatial capability evaluation for regional afforestation planning.
+          </p>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- Section 4: Methods, Tools & Academic Background -->
+    <section id="background" aria-labelledby="heading-bg">
+      <h2 id="heading-bg" class="section-heading">Earth Observation Methods &amp; Academic Background</h2>
+      <div class="grid-two">
+
+        <div class="info-block">
+          <h3>Methods &amp; Geospatial Stack</h3>
+          <ul class="clean-list">
+            <li><strong>Cloud Earth Observation &amp; Spatial ML:</strong> Google Earth Engine (JavaScript API, interactive split-screen Apps), Harmonized Sentinel-2 &amp; ESA WorldCover compositing, multi-algorithm classification (RF, GTB, RBF-SVM, CART), 5-fold spatial block cross-validation, SRTM DEM integration.</li>
+            <li><strong>Object-Based Image Analysis (OBIA):</strong> eCognition Developer 9.1 (Multiresolution Segmentation, Fuzzy Logic, Nearest Neighbor, Haralick GLCM texture, spectral vegetation, water, built-up, and salinity indices) and ENVI 5.1 (DOS preprocessing, Artificial Neural Networks) across Landsat 5/7/8, Sentinel-2, and SPOT-5 archives.</li>
+            <li><strong>Landscape Ecology &amp; Spatial Modelling:</strong> FRAGSTATS 4.2 (PLAND, NP, PD, LPI, ED, AREA_MN/MPS, CA, TE), TerrSet (CA-Markov land-change simulation and hindcast auditing), ArcGIS Pro / ArcGIS 10.3 (GIS-MCDA), non-parametric benchmarking (Friedman, Wilcoxon, Kendall's W).</li>
+          </ul>
+        </div>
+
+        <div class="info-block">
+          <h3>Education &amp; Academic Distinctions</h3>
+          <ul class="clean-list">
+            <li><strong>M.Sc. in Land Use Planning (2016-2018):</strong> University of Tabriz, Iran. Cumulative GPA 18.62 / 20.00 (Core Coursework 18.94 / 20.00; Spatial Statistics &amp; GIS 19.50 / 20.00; Thesis 19.60 / 20.00).</li>
+            <li><strong>National Merit Scholarship (Top 0.01%):</strong> Ranked 27th nationwide among ~200,000 candidates in the Iranian National M.Sc. Entrance Examination; full MSRT merit scholarships for both M.Sc. and B.Sc. degrees.</li>
+            <li><strong>B.Sc. in Geography and Urban Planning (2010-2014):</strong> University of Tabriz, Iran. Cumulative GPA 16.93 / 20.00 (Thesis 19.00 / 20.00).</li>
+            <li><strong>Selected International Training:</strong> International Seminar <em>Urbanization, Planning System and Spatial Environmental Development: Germany &amp; Iran</em> (TU Dortmund &amp; University of Tabriz, March 2021); GIS, Mapping, and Spatial Analysis Specialization (University of Toronto).</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    Arezoo Rahimi, M.Sc. &middot; Tabriz, Iran &middot;
+    <a href="mailto:arezoo.rahimi.9121@gmail.com">arezoo.rahimi.9121@gmail.com</a> &middot;
+    Open-science datasets and GEE benchmarks licensed under CC BY 4.0.
+  </footer>
+
+</body>
+</html>
